@@ -50,11 +50,14 @@ a:hover{color:#FF5B36}
       <div style="position:absolute; inset:0; z-index:2; display:flex; align-items:center; justify-content:center; padding:0 clamp(72px,7vw,120px); box-sizing:border-box; pointer-events:none">
         <div style="display:flex; flex-direction:column; align-items:flex-start; gap:clamp(12px,1.6vh,22px); max-width:34ch; text-align:left; pointer-events:auto">
         <p style="margin:0; text-align:left; font-size:clamp(20px,2vw,34px); letter-spacing:-0.01em; color:var(--cream,#F3EFED)">{{ projTitle }}</p>
+        <sc-if value="{{ projCreditName }}" hint-placeholder-val="{{ false }}">
+          <p style="margin:0; text-align:left; font-size:clamp(12px,1vw,16px); letter-spacing:0.08em; text-transform:uppercase; color:var(--cream,#F3EFED); opacity:0.8">In collaboration with <a href="{{ projCreditHref }}" target="_blank" rel="noopener" style="color:var(--cream,#F3EFED); text-decoration:underline; text-underline-offset:0.2em" style-hover="color:var(--orange,#FF5B36)">{{ projCreditName }}</a></p>
+        </sc-if>
         <sc-if value="{{ slideText }}" hint-placeholder-val="{{ false }}">
           <p style="margin:0; text-align:left; font-size:clamp(18px,1.8vw,30px); line-height:1.45; text-wrap:pretty; color:var(--cream,#F3EFED)">{{ slideText }}</p>
         </sc-if>
         <sc-if value="{{ projVideo }}" hint-placeholder-val="{{ false }}">
-          <button onClick="{{ openVideo }}" style="margin-top:clamp(8px,1.2vh,16px);display:inline-flex; align-items:center; justify-content:center; box-sizing:border-box; width:clamp(150px,14vw,220px); height:clamp(34px,2.8vw,42px); border:1px solid var(--orange,#FF5B36); border-radius:5.5px; background:var(--orange,#FF5B36); color:var(--ink,#231F20); font-size:clamp(13px,1.19vw,18px); line-height:1; cursor:pointer; font-family:inherit" style-hover="background:var(--ink,#231F20); color:var(--orange,#FF5B36)">View the prototype</button>
+          <button onClick="{{ openVideo }}" style="margin-top:clamp(8px,1.2vh,16px);display:inline-flex; align-items:center; justify-content:center; box-sizing:border-box; width:clamp(150px,14vw,220px); height:clamp(34px,2.8vw,42px); border:1px solid var(--orange,#FF5B36); border-radius:5.5px; background:var(--orange,#FF5B36); color:var(--ink,#231F20); font-size:clamp(13px,1.19vw,18px); line-height:1; cursor:pointer; font-family:inherit" style-hover="background:var(--ink,#231F20); color:var(--orange,#FF5B36)">{{ projVideoLabel }}</button>
         </sc-if>
         <sc-if value="{{ projBehance }}" hint-placeholder-val="{{ false }}">
           <a href="{{ projBehance }}" target="_blank" rel="noopener" style="margin-top:clamp(8px,1.2vh,16px);display:inline-flex; align-items:center; justify-content:center; box-sizing:border-box; width:clamp(140px,13vw,200px); height:clamp(34px,2.8vw,42px); border:1px solid var(--orange,#FF5B36); border-radius:5.5px; background:var(--orange,#FF5B36); color:var(--ink,#231F20); font-size:clamp(13px,1.19vw,18px); line-height:1" style-hover="background:var(--ink,#231F20); color:var(--orange,#FF5B36)">View on Behance</a>
@@ -84,6 +87,7 @@ a:hover{color:#FF5B36}
   <sc-if value="{{ showIndex }}" hint-placeholder-val="{{ false }}">
     <section data-screen-label="Index overlay" style="position:fixed; inset:0; z-index:5; background:var(--cream,#F3EFED); display:flex; align-items:center; padding:0 clamp(24px,6vw,120px) 0 max(72px, clamp(24px,6vw,120px))">
       <ol style="margin:0; padding:0; list-style:none; display:flex; flex-direction:column; gap:clamp(10px,1.6vh,20px)">
+        <li><a href="#klej" style="display:block; font-size:clamp(28px,4.2vw,80px); line-height:1; letter-spacing:-0.02em" style-hover="color:var(--orange,#FF5B36)">Klej &mdash; Type in Motion</a></li>
         <li><a href="#la-habana" style="display:block; font-size:clamp(28px,4.2vw,80px); line-height:1; letter-spacing:-0.02em" style-hover="color:var(--orange,#FF5B36)">City Branding &mdash; La Habana</a></li>
         <li><a href="#astro" style="display:block; font-size:clamp(28px,4.2vw,80px); line-height:1; letter-spacing:-0.02em" style-hover="color:var(--orange,#FF5B36)">App &mdash; Astro Surf</a></li>
         <li><a href="#transmedia" style="display:block; font-size:clamp(28px,4.2vw,80px); line-height:1; letter-spacing:-0.02em" style-hover="color:var(--orange,#FF5B36)">Dise&ntilde;o Transmedia</a></li>
@@ -108,12 +112,14 @@ a:hover{color:#FF5B36}
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1920,&quot;height&quot;:1080}}">
 const SOURCES = [
+  { src: 'assets/canvas/klej-01.jpg', cap: 'Klej · Type in Motion', href: '#klej', w: 320, ar: 7 / 4 },
   { src: 'assets/canvas/thumb.jpg', cap: 'App · Astro Surf', href: '#astro', w: 300, ar: 3 / 2 },
   { src: 'assets/canvas/punto-bossa-1.jpg', cap: 'Punto Bossa', href: '#punto', w: 230, ar: 4 / 5 },
   { src: 'assets/canvas/behance-ai-01.jpg', cap: 'City Branding · La Habana', href: '#la-habana', w: 340, ar: 8 / 5 },
   { src: 'assets/canvas/IMG_9407.jpg', cap: 'Analog Photography', href: '#analog', w: 280, ar: 3 / 2 },
   { src: 'uploads/editorial.gif', cap: 'Typezine Longi', href: '#editorial', w: 300, ar: 13 / 10 },
   { src: 'assets/canvas/behanceeee-02.jpg', cap: 'Diseño Transmedia', href: '#transmedia', w: 320, ar: 5 / 3 },
+  { src: 'assets/canvas/klej-03.jpg', cap: 'Klej · numerals', href: '#klej', w: 300, ar: 7 / 4 },
   { src: 'assets/canvas/IMG_9611.jpg', cap: 'Analog Photography', href: '#analog', w: 220, ar: 2 / 3 },
   { src: 'assets/canvas/behance-ai-09.jpg', cap: 'La Habana · social', href: '#la-habana', w: 300, ar: 7 / 4 },
   { src: 'assets/canvas/IMG_1604.jpg', cap: 'Transmedia · flipbook', href: '#transmedia', w: 220, ar: 3 / 4 },
@@ -125,6 +131,17 @@ const SOURCES = [
   { src: 'assets/canvas/IMG_9483.jpg', cap: 'Analog Photography', href: '#analog', w: 220, ar: 2 / 3 }
 ];
 const PROJECTS = {
+  'klej': {
+    title: 'Klej — Type in Motion',
+    slides: [
+      { src: 'assets/canvas/klej-01.jpg', text: 'Klej — a liquid display typeface brought to life in Blender. Letters that melt, drip and reform in chrome.' },
+      { src: 'assets/canvas/klej-02.jpg', text: 'It started by hand: the alphabet drawn in ink before going 3D.' },
+      { src: 'assets/canvas/klej-03.jpg', text: 'Numerals in molten metal and heat.' },
+      { src: 'assets/canvas/klej-04.jpg' },
+      { src: 'assets/canvas/klej-05.jpg', text: 'Metal que fluye — heat turns metal into motion.' },
+      { src: 'assets/canvas/klej-06.jpg' }
+    ]
+  },
   'la-habana': {
     title: 'City Branding — La Habana',
     behance: 'https://www.behance.net/gallery/253094301/La-Habana-Ciudades-Gabriele-3',
@@ -180,6 +197,9 @@ class Component extends DCLogic {
       projTitle: p ? p.title : '',
       projBehance: p && p.behance ? p.behance : false,
       projVideo: p && p.video ? p.video : false,
+      projVideoLabel: p && p.videoLabel ? p.videoLabel : 'View the prototype',
+      projCreditName: p && p.credit ? p.credit.name : false,
+      projCreditHref: p && p.credit ? p.credit.href : '',
       videoOpen: !!this.state.videoOpen && !!(p && p.video),
       videoSrc: p && p.video ? 'https://www.youtube.com/embed/' + ((p.video.split('v=')[1] || p.video.split('youtu.be/')[1] || '').split(/[&?]/)[0]) + '?rel=0&playsinline=1' : '',
       openVideo: () => this.setState({ videoOpen: true }),
