@@ -51,7 +51,7 @@ a:hover{color:#FF5B36}
         <div style="display:flex; flex-direction:column; align-items:flex-start; gap:clamp(12px,1.6vh,22px); max-width:34ch; text-align:left; pointer-events:auto">
         <p style="margin:0; text-align:left; font-size:clamp(20px,2vw,34px); letter-spacing:-0.01em; color:var(--cream,#F3EFED)">{{ projTitle }}</p>
         <sc-if value="{{ projCreditName }}" hint-placeholder-val="{{ false }}">
-          <p style="margin:0; text-align:left; font-size:clamp(12px,1vw,16px); letter-spacing:0.08em; text-transform:uppercase; color:var(--cream,#F3EFED); opacity:0.8">In collaboration with <a href="{{ projCreditHref }}" target="_blank" rel="noopener" style="color:var(--cream,#F3EFED); text-decoration:underline; text-underline-offset:0.2em" style-hover="color:var(--orange,#FF5B36)">{{ projCreditName }}</a></p>
+          <p style="margin:0; text-align:left; font-size:clamp(12px,1vw,16px); letter-spacing:0.08em; text-transform:uppercase; color:var(--cream,#F3EFED); opacity:0.8">In collaboration with <sc-if value="{{ projCreditHref }}" hint-placeholder-val="{{ false }}"><a href="{{ projCreditHref }}" target="_blank" rel="noopener" style="color:var(--cream,#F3EFED); text-decoration:underline; text-underline-offset:0.2em" style-hover="color:var(--orange,#FF5B36)">{{ projCreditName }}</a></sc-if><sc-if value="{{ projCreditPlain }}" hint-placeholder-val="{{ false }}">{{ projCreditName }}</sc-if></p>
         </sc-if>
         <sc-if value="{{ slideText }}" hint-placeholder-val="{{ false }}">
           <p style="margin:0; text-align:left; font-size:clamp(18px,1.8vw,30px); line-height:1.45; text-wrap:pretty; color:var(--cream,#F3EFED)">{{ slideText }}</p>
@@ -133,13 +133,14 @@ const SOURCES = [
 const PROJECTS = {
   'klej': {
     title: 'Klej — Type in Motion',
+    credit: { name: 'Lucía Berta' },
     slides: [
-      { src: 'assets/canvas/klej-01.jpg', text: 'Klej — a liquid display typeface brought to life in Blender. Letters that melt, drip and reform in chrome.' },
-      { src: 'assets/canvas/klej-02.jpg', text: 'It started by hand: the alphabet drawn in ink before going 3D.' },
-      { src: 'assets/canvas/klej-03.jpg', text: 'Numerals in molten metal and heat.' },
-      { src: 'assets/canvas/klej-04.jpg' },
-      { src: 'assets/canvas/klej-05.jpg', text: 'Metal que fluye — heat turns metal into motion.' },
-      { src: 'assets/canvas/klej-06.jpg' }
+      { src: 'assets/canvas/klej-01.jpg', text: 'A display typeface inspired by mercury and heat: matter that loses its shape, expands and fuses into a universe of its own. Tipo Mov, Cátedra Furlino, 2026.' },
+      { src: 'assets/canvas/klej-02.jpg', text: 'Every glyph began as liquid. We let plasticola fall in strokes and drops, watched it spread, then redrew each letter in vector, keeping the gesture instead of correcting it.' },
+      { src: 'assets/canvas/klej-03.jpg', text: 'Warm gradients bring temperature to the metal.' },
+      { src: 'assets/canvas/klej-04.jpg', text: 'Numerals and signs, modeled and lit in Blender.' },
+      { src: 'assets/canvas/klej-05.jpg', text: 'Mercury is the only metal that is liquid at room temperature: heavy and cold, yet able to flow.' },
+      { src: 'assets/canvas/klej-06.jpg', text: 'Metal meets nature: cold matter turns beautiful when it touches something alive.' }
     ]
   },
   'la-habana': {
@@ -199,7 +200,8 @@ class Component extends DCLogic {
       projVideo: p && p.video ? p.video : false,
       projVideoLabel: p && p.videoLabel ? p.videoLabel : 'View the prototype',
       projCreditName: p && p.credit ? p.credit.name : false,
-      projCreditHref: p && p.credit ? p.credit.href : '',
+      projCreditHref: p && p.credit && p.credit.href ? p.credit.href : false,
+      projCreditPlain: !!(p && p.credit && !p.credit.href),
       videoOpen: !!this.state.videoOpen && !!(p && p.video),
       videoSrc: p && p.video ? 'https://www.youtube.com/embed/' + ((p.video.split('v=')[1] || p.video.split('youtu.be/')[1] || '').split(/[&?]/)[0]) + '?rel=0&playsinline=1' : '',
       openVideo: () => this.setState({ videoOpen: true }),
