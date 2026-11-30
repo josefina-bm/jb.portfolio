@@ -59,6 +59,9 @@ a:hover{color:#FF5B36}
         <sc-if value="{{ projVideo }}" hint-placeholder-val="{{ false }}">
           <button onClick="{{ openVideo }}" style="margin-top:clamp(8px,1.2vh,16px);display:inline-flex; align-items:center; justify-content:center; box-sizing:border-box; width:clamp(150px,14vw,220px); height:clamp(34px,2.8vw,42px); border:1px solid var(--orange,#FF5B36); border-radius:5.5px; background:var(--orange,#FF5B36); color:var(--ink,#231F20); font-size:clamp(13px,1.19vw,18px); line-height:1; cursor:pointer; font-family:inherit" style-hover="background:var(--ink,#231F20); color:var(--orange,#FF5B36)">{{ projVideoLabel }}</button>
         </sc-if>
+        <sc-if value="{{ projPage }}" hint-placeholder-val="{{ false }}">
+          <a href="{{ projPage }}" style="margin-top:clamp(8px,1.2vh,16px);display:inline-flex; align-items:center; justify-content:center; box-sizing:border-box; padding:0 clamp(14px,1.4vw,22px); height:clamp(34px,2.8vw,42px); border:1px solid var(--orange,#FF5B36); border-radius:5.5px; background:var(--orange,#FF5B36); color:var(--ink,#231F20); font-size:clamp(13px,1.19vw,18px); line-height:1" style-hover="background:var(--ink,#231F20); color:var(--orange,#FF5B36)">Full project &amp; bitácora</a>
+        </sc-if>
         <sc-if value="{{ projBehance }}" hint-placeholder-val="{{ false }}">
           <a href="{{ projBehance }}" target="_blank" rel="noopener" style="margin-top:clamp(8px,1.2vh,16px);display:inline-flex; align-items:center; justify-content:center; box-sizing:border-box; width:clamp(140px,13vw,200px); height:clamp(34px,2.8vw,42px); border:1px solid var(--orange,#FF5B36); border-radius:5.5px; background:var(--orange,#FF5B36); color:var(--ink,#231F20); font-size:clamp(13px,1.19vw,18px); line-height:1" style-hover="background:var(--ink,#231F20); color:var(--orange,#FF5B36)">View on Behance</a>
         </sc-if>
@@ -134,6 +137,7 @@ const PROJECTS = {
   'klej': {
     title: 'Klej — Type in Motion',
     credit: { name: 'Lucía Berta' },
+    page: 'Klej.dc.html',
     slides: [
       { src: 'assets/canvas/klej-01.jpg', text: 'A display typeface inspired by mercury and heat: matter that loses its shape, expands and fuses into a universe of its own. Tipo Mov, Cátedra Furlino, 2026.' },
       { src: 'assets/canvas/klej-02.jpg', text: 'Every glyph began as liquid. We let plasticola fall in strokes and drops, watched it spread, then redrew each letter in vector, keeping the gesture instead of correcting it.' },
@@ -197,6 +201,7 @@ class Component extends DCLogic {
       showProject: !!p,
       projTitle: p ? p.title : '',
       projBehance: p && p.behance ? p.behance : false,
+      projPage: p && p.page ? p.page : false,
       projVideo: p && p.video ? p.video : false,
       projVideoLabel: p && p.videoLabel ? p.videoLabel : 'View the prototype',
       projCreditName: p && p.credit ? p.credit.name : false,

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Klej — Type in Motion · Josefina Baccarin</title>
+<meta name="description" content="Klej, a liquid display typeface inspired by mercury and heat. By Lucía Berta and Josefina Baccarin, Tipo Mov, Cátedra Furlino, 2026.">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+html,body{margin:0;padding:0}
+body{background:#F3EFED;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block;width:100%;height:auto}
+.k-wrap{padding-left:max(72px, clamp(24px,7vw,120px));padding-right:clamp(24px,6vw,120px)}
+.k-intro{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(32px,6vw,120px);align-items:start}
+.k-meta{display:grid;grid-template-columns:auto 1fr;gap:10px 24px;margin:0;font-size:clamp(13px,1.05vw,16px);line-height:1.4}
+.k-meta dt{letter-spacing:0.12em;text-transform:uppercase;opacity:0.55;font-size:0.85em;padding-top:0.15em}
+.k-meta dd{margin:0}
+.k-steps{list-style:none;margin:0;padding:0;border-top:1px solid rgba(35,31,32,0.2)}
+.k-steps li{display:grid;grid-template-columns:clamp(48px,6vw,110px) minmax(0,1fr) minmax(0,1.4fr);gap:clamp(12px,3vw,48px);padding:clamp(18px,2.4vw,32px) 0;border-bottom:1px solid rgba(35,31,32,0.2);align-items:baseline}
+.k-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0}
+.k-gallery>div{overflow:hidden;aspect-ratio:16/9;background:#E4DFDC}
+.k-gallery img{height:100%;object-fit:cover;transition:transform 0.6s cubic-bezier(0.22,1,0.36,1)}
+.k-gallery>div:hover img{transform:scale(1.04)}
+.k-frame{width:100%;aspect-ratio:16/10;border:0;display:block;background:#141211}
+.k-credits{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,48px)}
+.k-btn{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;padding:0 clamp(16px,1.6vw,26px);height:clamp(36px,2.9vw,44px);border:1px solid #FF5B36;border-radius:5.5px;background:#FF5B36;color:#231F20;font-size:clamp(13px,1.19vw,18px);line-height:1;transition:background 0.25s,color 0.25s}
+.k-btn:hover{background:#F3EFED;color:#231F20}
+@media (max-width:900px){
+  .k-intro{grid-template-columns:1fr}
+  .k-steps li{grid-template-columns:44px 1fr}
+  .k-steps li p{grid-column:2}
+  .k-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .k-credits{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .k-frame{aspect-ratio:3/4}
+}
+@media (max-width:560px){
+  .k-wrap{padding-left:56px;padding-right:20px}
+  .k-gallery{grid-template-columns:1fr}
+  .k-credits{grid-template-columns:1fr}
+}
+</style>
+</helmet>
+<div style="--orange:#FF5B36; --cream:#F3EFED; --ink:#231F20; background:var(--cream); color:var(--ink); font-family:'Neue Haas Grotesk Display Pro','Neue Haas Grotesk Text Pro','Neue Haas Grotesk','Neue Haas Unica','Helvetica Neue',Helvetica,Arial,sans-serif">
+
+  <header style="display:flex; align-items:center; justify-content:space-between; gap:16px; padding:clamp(16px,2vw,28px) clamp(16px,3.47vw,52px); position:relative; z-index:10; background:var(--cream,#F3EFED)">
+    <a href="Portfolio v2.dc.html" aria-label="Josefina Baccarin — home" style="display:block; flex:none; width:clamp(22px,2.05vw,31px)"><svg viewBox="439 107 44 63" style="display:block; width:100%; height:auto; overflow:visible"><path d="M474.166 124.399C479.041 123.288 483 120.077 483 115.116C483 109.394 478.582 107 471.872 107H458.334L457.989 108.635C462.694 109.043 463.267 109.394 462.521 113.597L460.626 123.523H448.752L448.351 125.158C453.457 125.682 453.802 125.801 452.939 130.471L448.752 152.718C446.801 162.993 444.966 166.554 439 168.189L439.459 170C440.606 169.884 442.672 169.533 444.621 168.541C449.44 166.089 451.734 161.884 453.226 153.826L457.644 130.471C458.227 127.347 458.601 126.259 460.208 125.719L457.875 137.946C457.445 140.598 457.416 140.825 457.136 142.908C457.134 143.82 457.838 144.572 458.735 144.612L466.708 144.953C475.6 144.953 482.312 140.575 482.312 133.392C482.312 128.371 478.412 125.452 474.166 124.401V124.399ZM467.396 112.021C467.911 108.986 468.83 108.927 471.124 108.927C474.337 108.927 477.95 110.27 477.95 115.175C477.95 120.08 475.197 123.525 468.599 123.525H465.214L467.394 112.024L467.396 112.021ZM467.282 142.908C463.095 142.908 461.717 142.032 462.521 137.711L464.815 125.509H467.741C472.674 125.509 477.092 127.436 477.092 133.333C477.092 139.23 472.961 142.908 467.284 142.908H467.282Z" fill="var(--ink,#231F20)"></path></svg></a>
+    <h1 style="margin:0; font-size:clamp(15px,1.5vw,23px); line-height:1; letter-spacing:-0.01em; font-weight:400">Liquid <em style="font-style:italic; color:var(--orange)">display type</em></h1>
+    <div style="display:flex; align-items:center; gap:clamp(14px,1.6vw,28px)">
+      <span style="font-size:clamp(11px,1.05vw,14px); letter-spacing:0.14em; color:var(--orange)">Klej</span>
+      <a href="Work v3.dc.html" aria-label="Close" style="display:block; font-size:clamp(18px,1.6vw,26px); line-height:1; color:var(--ink,#231F20)" style-hover="color:var(--orange,#FF5B36)">&times;</a>
+    </div>
+  </header>
+
+  <nav style="position:fixed; left:clamp(16px,3.47vw,52px); top:50%; transform:translateY(-50%); z-index:11; display:flex; flex-direction:column; align-items:center; gap:clamp(14px,1.6vw,24px); mix-blend-mode:difference">
+    <a href="Work v3.dc.html" style="color:#F3EFED; font-size:clamp(13px,1.19vw,18px); line-height:1.2; writing-mode:vertical-rl; transform:rotate(180deg)" style-hover="color:var(--orange,#FF5B36)">Projects</a>
+    <a href="About Me.dc.html" style="color:#F3EFED; font-size:clamp(13px,1.19vw,18px); line-height:1.2; writing-mode:vertical-rl; transform:rotate(180deg)" style-hover="color:var(--orange,#FF5B36)">About Me</a>
+  </nav>
+
+  <section data-screen-label="Hero" style="position:relative; height:min(88svh, 56.25vw); min-height:320px; overflow:hidden; background:#9DB4CF">
+    <img src="assets/canvas/klej-01.jpg" alt="Klej lettering in liquid chrome on a grassy hill" style="height:100%; object-fit:cover">
+  </section>
+
+  <section data-screen-label="Intro" class="k-wrap" style="padding-top:clamp(56px,8vw,140px); padding-bottom:clamp(56px,8vw,140px)">
+    <p style="margin:0 0 clamp(20px,2.4vw,36px); font-size:clamp(11px,0.95vw,14px); letter-spacing:0.14em; text-transform:uppercase; color:var(--orange)">Klej &mdash; Type in Motion</p>
+    <div class="k-intro">
+      <div>
+        <p style="margin:0; font-size:clamp(28px,4vw,68px); line-height:1.02; letter-spacing:-0.03em; font-weight:300; text-wrap:balance">A display typeface inspired by mercury and its relationship with heat.</p>
+        <p style="margin:clamp(24px,2.6vw,40px) 0 0; max-width:52ch; font-size:clamp(16px,1.35vw,21px); line-height:1.5; text-wrap:pretty">When matter touches heat it starts to transform: it loses its shape and expands, but its particles join with others and give birth to a universe of its own. Every letter of Klej began as liquid, poured by hand, then digitized, modeled and animated in 3D.</p>
+      </div>
+      <dl class="k-meta">
+        <dt>With</dt><dd>Lucía Berta</dd>
+        <dt>Tools</dt><dd>Blender, After Effects</dd>
+        <dt>Course</dt><dd>Tipo Mov, Cátedra Furlino</dd>
+        <dt>Year</dt><dd>2026</dd>
+      </dl>
+    </div>
+  </section>
+
+  <section data-screen-label="Alphabet">
+    <img src="assets/canvas/klej-02.jpg" alt="The Klej alphabet, hand-drawn from poured plasticola">
+  </section>
+
+  <section data-screen-label="Process" class="k-wrap" style="padding-top:clamp(56px,8vw,140px); padding-bottom:clamp(56px,8vw,140px)">
+    <div style="display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:16px; margin-bottom:clamp(28px,3.6vw,56px)">
+      <h2 style="margin:0; font-size:clamp(28px,4vw,68px); line-height:1; letter-spacing:-0.03em; font-weight:300">From a drop to a <em style="font-style:italic; color:var(--orange)">universe</em></h2>
+      <a href="#bitacora" style="font-size:clamp(13px,1.1vw,17px); border-bottom:1px solid currentColor; padding-bottom:2px" style-hover="color:var(--orange,#FF5B36)">Read the full bitácora &darr;</a>
+    </div>
+    <ol class="k-steps">
+      <li><span style="color:var(--orange); font-size:clamp(13px,1.1vw,17px); letter-spacing:0.08em">01</span><h3 style="margin:0; font-size:clamp(18px,1.7vw,28px); font-weight:400; letter-spacing:-0.01em">Water</h3><p style="margin:0; font-size:clamp(15px,1.2vw,19px); line-height:1.5">We started with water, hoping the fall of a drop would draw the letter. But surface tension closes it into tiny spheres: no trace, no control over the stroke.</p></li>
+      <li><span style="color:var(--orange); font-size:clamp(13px,1.1vw,17px); letter-spacing:0.08em">02</span><h3 style="margin:0; font-size:clamp(18px,1.7vw,28px); font-weight:400; letter-spacing:-0.01em">Plasticola</h3><p style="margin:0; font-size:clamp(15px,1.2vw,19px); line-height:1.5">A dense, glossy liquid that falls with weight. A continuous stroke, a heavier load or drop by drop: each way of pouring gave a different typeface.</p></li>
+      <li><span style="color:var(--orange); font-size:clamp(13px,1.1vw,17px); letter-spacing:0.08em">03</span><h3 style="margin:0; font-size:clamp(18px,1.7vw,28px); font-weight:400; letter-spacing:-0.01em">Expansion of the form</h3><p style="margin:0; font-size:clamp(15px,1.2vw,19px); line-height:1.5">We photographed the letters fresh and again minutes later. The material opens sideways and rounds every terminal.</p></li>
+      <li><span style="color:var(--orange); font-size:clamp(13px,1.1vw,17px); letter-spacing:0.08em">04</span><h3 style="margin:0; font-size:clamp(18px,1.7vw,28px); font-weight:400; letter-spacing:-0.01em">Digitization</h3><p style="margin:0; font-size:clamp(15px,1.2vw,19px); line-height:1.5">Once dry, we scanned the letters and redrew each glyph in vector, keeping the irregularities, highlights and joins. The idea wasn&rsquo;t to correct the fall, but to keep its gesture.</p></li>
+      <li><span style="color:var(--orange); font-size:clamp(13px,1.1vw,17px); letter-spacing:0.08em">05</span><h3 style="margin:0; font-size:clamp(18px,1.7vw,28px); font-weight:400; letter-spacing:-0.01em">Anatomy of the drop</h3><p style="margin:0; font-size:clamp(15px,1.2vw,19px); line-height:1.5">A line traces where each drop begins; the stain shows how, minute by minute, the material spreads from that path and joins itself until it defines the letter.</p></li>
+      <li><span style="color:var(--orange); font-size:clamp(13px,1.1vw,17px); letter-spacing:0.08em">06</span><h3 style="margin:0; font-size:clamp(18px,1.7vw,28px); font-weight:400; letter-spacing:-0.01em">Alphabet</h3><p style="margin:0; font-size:clamp(15px,1.2vw,19px); line-height:1.5">Lowercase, uppercase, numerals and signs: a complete display set.</p></li>
+      <li><span style="color:var(--orange); font-size:clamp(13px,1.1vw,17px); letter-spacing:0.08em">07</span><h3 style="margin:0; font-size:clamp(18px,1.7vw,28px); font-weight:400; letter-spacing:-0.01em">Graphic universe &mdash; Mercury</h3><p style="margin:0; font-size:clamp(15px,1.2vw,19px); line-height:1.5">The only metal that is liquid at room temperature: heavy and cold, yet able to flow. A world of opposites, where rough metal meets the bright, the iridescent and the living.</p></li>
+    </ol>
+  </section>
+
+  <section data-screen-label="Gallery" class="k-gallery">
+    <div><img src="assets/canvas/klej-07.jpg" alt="Iridescent liquid form" loading="lazy"></div>
+    <div><img src="assets/canvas/klej-08.jpg" alt="Iridescent drops separating" loading="lazy"></div>
+    <div><img src="assets/canvas/klej-05.jpg" alt="Chrome sphere reflecting the sky" loading="lazy"></div>
+    <div><img src="assets/canvas/klej-03.jpg" alt="Klej numerals in molten orange metal" loading="lazy"></div>
+    <div><img src="assets/canvas/klej-10.jpg" alt="Close-up of molten numerals" loading="lazy"></div>
+    <div><img src="assets/canvas/klej-04.jpg" alt="Klej numerals in chrome" loading="lazy"></div>
+    <div><img src="assets/canvas/klej-12.jpg" alt="Numerals fused into one chrome mass" loading="lazy"></div>
+    <div><img src="assets/canvas/klej-09.jpg" alt="Chrome surface reflecting sky and grass" loading="lazy"></div>
+    <div><img src="assets/canvas/klej-11.jpg" alt="Close-up of liquid chrome" loading="lazy"></div>
+  </section>
+
+  <section data-screen-label="Metal and nature" style="position:relative">
+    <img src="assets/canvas/klej-06.jpg" alt="Klej in chrome resting on a meadow" loading="lazy">
+    <p style="position:absolute; left:max(72px, clamp(24px,7vw,120px)); bottom:clamp(20px,3vw,48px); margin:0; max-width:30ch; font-size:clamp(16px,1.6vw,26px); line-height:1.35; color:var(--cream); text-shadow:0 1px 18px rgba(20,18,17,0.45)">Metal meets nature: cold matter turns beautiful when it touches something alive.</p>
+  </section>
+
+  <section id="bitacora" data-screen-label="Bitácora" class="k-wrap" style="background:var(--ink); color:var(--cream); padding-top:clamp(56px,8vw,140px); padding-bottom:clamp(56px,8vw,140px)">
+    <div style="display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:20px; margin-bottom:clamp(24px,3vw,44px)">
+      <div>
+        <p style="margin:0 0 12px; font-size:clamp(11px,0.95vw,14px); letter-spacing:0.14em; text-transform:uppercase; color:var(--orange)">Process journal &middot; 20 pages</p>
+        <h2 style="margin:0; font-size:clamp(28px,4vw,68px); line-height:1; letter-spacing:-0.03em; font-weight:300">Bitácora</h2>
+        <p style="margin:14px 0 0; max-width:46ch; font-size:clamp(15px,1.2vw,19px); line-height:1.5; opacity:0.8">Every step, from the first drops of water to the mercury universe, documented by Lucía and me.</p>
+      </div>
+      <a class="k-btn" href="https://drive.google.com/file/d/1eAtXQYCilE3eNhnocpw60Dit2Pb6dwFJ/view" target="_blank" rel="noopener">Open full screen &nearr;</a>
+    </div>
+    <iframe class="k-frame" src="https://drive.google.com/file/d/1eAtXQYCilE3eNhnocpw60Dit2Pb6dwFJ/preview" title="Klej bitácora (process journal)" loading="lazy" allow="autoplay; fullscreen" allowfullscreen></iframe>
+  </section>
+
+  <footer data-screen-label="Credits" class="k-wrap" style="padding-top:clamp(56px,8vw,120px); padding-bottom:clamp(40px,6vw,96px)">
+    <div class="k-credits" style="font-size:clamp(13px,1.05vw,16px); line-height:1.5">
+      <div><p style="margin:0 0 6px; letter-spacing:0.12em; text-transform:uppercase; font-size:0.85em; opacity:0.55">Art direction</p><p style="margin:0">Lucía Berta &amp; Josefina Baccarin</p></div>
+      <div><p style="margin:0 0 6px; letter-spacing:0.12em; text-transform:uppercase; font-size:0.85em; opacity:0.55">Typefaces</p><p style="margin:0">Klej (display), Helvetica Neue (secondary)</p></div>
+      <div><p style="margin:0 0 6px; letter-spacing:0.12em; text-transform:uppercase; font-size:0.85em; opacity:0.55">3D modeling &amp; render</p><p style="margin:0">Blender</p></div>
+      <div><p style="margin:0 0 6px; letter-spacing:0.12em; text-transform:uppercase; font-size:0.85em; opacity:0.55">Animation &amp; post</p><p style="margin:0">Adobe After Effects</p></div>
+      <div><p style="margin:0 0 6px; letter-spacing:0.12em; text-transform:uppercase; font-size:0.85em; opacity:0.55">Sound</p><p style="margin:0">Experiments with audio textures</p></div>
+      <div><p style="margin:0 0 6px; letter-spacing:0.12em; text-transform:uppercase; font-size:0.85em; opacity:0.55">Production</p><p style="margin:0">Tipo Mov, Cátedra Furlino, 2026</p></div>
+    </div>
+    <div style="margin-top:clamp(56px,8vw,120px); display:flex; flex-wrap:wrap; gap:24px; align-items:flex-end; justify-content:space-between">
+      <a href="Work v3.dc.html" style="font-size:clamp(24px,4.4vw,64px); line-height:1; letter-spacing:-0.03em; font-weight:300" style-hover="color:var(--orange,#FF5B36)">More projects &rarr;</a>
+      <a href="mailto:josefinabaccarinm@gmail.com" style="font-size:clamp(15px,1.6vw,22px); border-bottom:1px solid currentColor; padding-bottom:2px" style-hover="color:var(--orange,#FF5B36)">josefinabaccarinm@gmail.com</a>
+    </div>
+  </footer>
+</div>
+</x-dc>
+</body>
+</html>
