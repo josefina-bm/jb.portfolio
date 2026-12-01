@@ -3,7 +3,8 @@
   var root = document.documentElement;
 
   // 1. escala: la página se diseña a 1440 px y se ajusta al ancho de la ventana
-  function escalar() { root.style.setProperty('--s', root.clientWidth / 1440); }
+  // por debajo de 900 px no se escala: styles.css arma una versión en columna
+  function escalar() { var w = root.clientWidth; root.style.setProperty('--s', w < 900 ? 1 : w / 1440); }
   escalar();
   window.addEventListener('resize', escalar);
 
