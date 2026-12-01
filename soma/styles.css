@@ -105,7 +105,13 @@ img, video, svg { display: block; }
 /* navegación */
 .nav-in { display: flex; align-items: center; gap: 18px; }
 .nav-in a { color: var(--negro); text-decoration: none; font-weight: 500; font-size: 11px; line-height: 1.22; letter-spacing: -0.165px; padding: 4px 2px; }
-.nav-in a.nav-logo { padding: 0; margin-right: 14px; }
+.nav-in a.nav-logo { padding: 0; margin-right: 14px; color: var(--naranja); }
+.nav-in a.nav-logo:hover { color: var(--negro); }
+
+/* cierre · volver al portfolio */
+.cta-volver { display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 20px; border: 1px solid #fff; border-radius: 5.5px;
+  color: #fff; text-decoration: none; font-weight: 500; font-size: 15px; line-height: 1; letter-spacing: -0.15px; transition: background .2s ease, color .2s ease; }
+.cta-volver:hover { background: #fff; color: var(--naranja); }
 .nav-in a:hover, .nav-in a.activo { color: var(--naranja); }
 
 /* 03 · visor de pantallas */
