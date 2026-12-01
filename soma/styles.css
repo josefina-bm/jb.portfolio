@@ -1,0 +1,133 @@
+/* SOMA · landing
+   Tipografía: Neue Haas Grotesk Display desde Adobe Fonts (proyecto «soma»).
+   Pesos de Adobe: 300 = 35 Thin · 400 = 45 Light · 500 = 55 Roman · 600 = 65 Medium.
+   Cada sección es una mesa de 1440 px;
+   la página entera se escala al ancho de la ventana con --s (ver main.js). */
+
+
+:root {
+  --naranja: #c36428;
+  --negro: #1a1919;
+  --blanco: #ffffff;
+  --hielo: #c1d7e0;
+  --crema: #f7f0de;
+  --gris: #efefef;
+  --nh: 'neue-haas-grotesk-display', sans-serif;
+  --gar: 'eb-garamond', 'EB Garamond', serif;
+  --s: 1;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+html, body { margin: 0; padding: 0; background: var(--blanco); overflow-x: hidden; }
+body { font-family: var(--nh); font-weight: 500; color: var(--negro); -webkit-font-smoothing: antialiased; text-rendering: geometricPrecision; }
+p, h1, h2, h3, figure, ol, ul { margin: 0; padding: 0; font-weight: inherit; font-size: inherit; }
+img, video, svg { display: block; }
+
+/* ---------- escala global ---------- */
+.page { width: 1440px; zoom: var(--s); }
+
+/* ---------- mesa de sección ---------- */
+.ab { position: relative; width: 1440px; overflow: hidden; }
+.ab > * { position: absolute; }
+.fill { left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; }
+
+/* ---------- tipografía ---------- */
+.thin   { font-weight: 300; }
+.light  { font-weight: 400; }
+.roman  { font-weight: 500; }
+.medium { font-weight: 600; }
+.gar    { font-family: var(--gar); font-weight: 400; }
+.nw     { white-space: nowrap; }
+.up     { text-transform: uppercase; }
+
+/* número de página (folio) */
+.folio { left: 16px; font-weight: 500; font-size: 11px; line-height: 1.22; letter-spacing: -0.165px; white-space: nowrap; }
+
+/* etiquetas verticales */
+.vl { display: flex; align-items: center; justify-content: center; }
+.vl > span { flex: none; transform: rotate(90deg); white-space: nowrap; font-weight: 500; font-size: 10.5px; line-height: 1.22; letter-spacing: 0.63px; text-transform: uppercase; }
+.vl.ccw > span { transform: rotate(-90deg); }
+/* títulos gigantes verticales */
+.vt { display: flex; align-items: center; justify-content: center; pointer-events: none; }
+.vt > span { flex: none; transform: rotate(-90deg); white-space: nowrap; font-weight: 300; line-height: 0.86; }
+
+/* índice con superíndices */
+.idx { display: flex; flex-wrap: wrap; gap: 0 16px; width: 500px; overflow: hidden; white-space: nowrap; align-content: flex-start; }
+.idx > span { display: flex; gap: 5px; align-items: flex-start; overflow: hidden; }
+.idx b { font-weight: 400; font-size: 58px; line-height: 60px; letter-spacing: -2.61px; }
+.idx sup { font-weight: 500; font-size: 22px; line-height: 30px; color: var(--naranja); vertical-align: baseline; }
+
+/* marcador cuadrado */
+.sq { background: var(--negro); width: 8px; height: 8px; }
+
+/* textos chicos recurrentes */
+.t13 { font-size: 13px; line-height: 16px; letter-spacing: -0.195px; width: 190px; }
+.t13 strong { font-weight: 600; }
+.dato-t { font-weight: 600; font-size: 13px; line-height: 1.22; letter-spacing: -0.195px; white-space: nowrap; }
+.dato-n { font-weight: 400; font-size: 34px; line-height: 1; letter-spacing: -1.02px; white-space: nowrap; }
+.dato-s { font-weight: 500; font-size: 13px; line-height: 1.22; letter-spacing: -0.195px; white-space: nowrap; color: rgba(26,25,25,0.65); }
+
+/* ---------- ventana Safari ---------- */
+.safari { background: #2b2a2a; border: 0.83px solid rgba(255,255,255,0.14); border-radius: 11.619px; overflow: hidden;
+  box-shadow: 0 11.619px 29.879px rgba(0,0,0,0.32); width: 1025px; display: flex; flex-direction: column; }
+.safari .barra { height: 38.178px; flex: none; display: flex; align-items: center; justify-content: space-between; padding: 0 14.939px; }
+.safari .barra img { width: 91.296px; height: 9.96px; }
+.safari .dir { background: var(--negro); border-radius: 6.64px; padding: 4.98px 91.296px; font-weight: 500; font-size: 12.034px; line-height: 14.607px; color: rgba(255,255,255,0.7); white-space: nowrap; }
+.safari .esp { width: 91.296px; height: 0.83px; }
+.safari video, .safari .clip { width: 1025px; height: 576.822px; object-fit: cover; flex: none; background: #000; }
+
+/* pie de figura */
+.fila { display: flex; gap: 30px; align-items: flex-start; overflow: hidden; }
+.fig { font-family: var(--gar); font-weight: 400; font-size: 15px; line-height: 18px; letter-spacing: -0.075px; color: var(--naranja); white-space: nowrap; }
+.col { flex: 1 0 0; display: flex; flex-direction: column; gap: 6px; min-width: 1px; font-weight: 500; }
+
+/* ---------- navegación fija ---------- */
+.nav { position: fixed; top: 0; right: 0; z-index: 50; width: 1440px; height: 0; zoom: var(--s); pointer-events: none; }
+.nav-in { position: absolute; pointer-events: auto; }
+
+/* videos que ocupan una sección completa */
+.full-video { left: 0; top: 0; width: 1440px; height: 900px; object-fit: cover; background: #000; }
+
+/* 02 Sistema */
+.col-hielo { background: var(--hielo); opacity: 0.31; }
+.filete { width: 480px; height: 1px; background: rgba(26,25,25,0.25); }
+
+/* ventana Safari reducida (misma ventana escalada y recortada) */
+.safari-mini { background: #2b2a2a; border: 0.377px solid rgba(255,255,255,0.14); border-radius: 5.283px; overflow: hidden;
+  box-shadow: 0 5.283px 13.584px rgba(0,0,0,0.32); }
+.safari-mini .barra { height: 38.178px; display: flex; align-items: center; justify-content: space-between; padding: 0 14.939px; }
+.safari-mini .barra img { width: 91.296px; height: 9.96px; }
+.safari-mini .dir { background: var(--negro); border-radius: 6.64px; padding: 4.98px 91.296px; font-weight: 500; font-size: 12.034px; line-height: 14.607px; color: rgba(255,255,255,0.7); white-space: nowrap; }
+.safari-mini .esp { width: 91.296px; height: 0.83px; }
+.safari-mini video { width: 1025px; height: 576.822px; object-fit: cover; background: #000; }
+
+/* navegación */
+.nav-in { display: flex; align-items: center; gap: 18px; }
+.nav-in a { color: var(--negro); text-decoration: none; font-weight: 500; font-size: 11px; line-height: 1.22; letter-spacing: -0.165px; padding: 4px 2px; }
+.nav-in a.nav-logo { padding: 0; margin-right: 14px; }
+.nav-in a:hover, .nav-in a.activo { color: var(--naranja); }
+
+/* 03 · visor de pantallas */
+button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+.visor-lista { list-style: none; width: 182px; border-bottom: 1px solid rgba(26,25,25,0.15); }
+.visor-lista li { border-top: 1px solid rgba(26,25,25,0.15); }
+.visor-lista button { position: relative; display: flex; gap: 9px; width: 100%; text-align: left; padding: 10px 0 10px 15px; font-weight: 500; font-size: 13.5px; line-height: 17px; letter-spacing: -0.2px; color: #2d3340; }
+.visor-lista button span { flex: none; font-size: 12.5px; color: rgba(26,25,25,0.6); }
+.visor-lista button.activo span { color: var(--naranja); }
+.visor-lista button.activo::before { content: ''; position: absolute; left: 0; top: 14px; width: 6px; height: 6px; border-radius: 50%; background: var(--naranja); }
+.visor-lista button:hover { color: var(--naranja); }
+.visor-flecha { width: 40px; height: 40px; border: 1px solid #2d3340; border-radius: 50%; font-size: 15px; line-height: 38px; text-align: center; color: #2d3340; }
+.visor-flecha:hover { border-color: var(--naranja); color: var(--naranja); }
+.visor-img { transition: opacity .25s ease; }
+
+/* 04 · dobles (índice + grilla) */
+.doble-grande { object-fit: contain; box-shadow: 0 6px 24px rgba(0,0,0,0.35); }
+.dobles-grilla { display: grid; grid-template-columns: repeat(4, 232px); grid-auto-rows: 160px; gap: 18px 17px; }
+.dobles-grilla img { width: 100%; height: 100%; object-fit: contain; }
+
+/* 01 · carrusel de fotos y videos (arrastrar hacia los costados) */
+.carrusel { display: flex; gap: 40px; padding: 0 62px 0 56px; overflow-x: auto; overflow-y: hidden; scroll-snap-type: x mandatory; scrollbar-width: none; cursor: grab; }
+.carrusel::-webkit-scrollbar { display: none; }
+.carrusel.arrastrando { cursor: grabbing; scroll-snap-type: none; }
+.carrusel > img, .carrusel > video { flex: none; width: 1322px; height: 603px; object-fit: cover; scroll-snap-align: center; user-select: none; background: #ddd; }
